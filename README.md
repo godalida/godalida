@@ -110,53 +110,36 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
 
 ## 🚀 Open Source
 
-Tools for data engineers, all published on PyPI.
+<p align="center">
+  <a href="https://github.com/godalida/marthouse"><img src="./assets/products/marthouse.webp" alt="Marthouse: the open-source app for dbt Core and dlt. Load, transform and explore your data in one app." width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/godalida/marthouse"><img src="https://img.shields.io/github/stars/godalida/marthouse?style=flat-square&logo=github&label=Star&color=5B5BD6" alt="GitHub stars" /></a>
+  <a href="https://pypi.org/project/marthouse/"><img src="https://img.shields.io/pypi/v/marthouse?style=flat-square&color=5B5BD6&label=PyPI" alt="PyPI" /></a>
+  <a href="https://github.com/godalida/marthouse/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/godalida/marthouse/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+</p>
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><img src="./assets/logos/marthouse.svg" width="28" height="28" align="center" alt="" /> <a href="https://github.com/godalida/marthouse">Marthouse</a></h3>
-      <a href="https://github.com/godalida/marthouse"><img src="https://raw.githubusercontent.com/godalida/marthouse/main/docs/assets/banner.svg" alt="Marthouse: load, transform and explore your data in one app" width="100%" /></a>
-      <br/>
-      <b>The open-source app for dbt Core and dlt.</b><br/>
-      Load data from APIs, databases and files, transform it with tested models, and explore the results, all in one app, without living in a terminal and without giving up the plain files your team reviews in Git.
-      <br/><br/>
-      <sub>Visual model builder · lineage &amp; impact analysis · dlt pipelines from forms · SQL scratchpad with <code>ref()</code> · self-hosted team mode · no lock-in</sub>
-      <br/><br/>
-      <a href="https://pypi.org/project/marthouse/"><img src="https://img.shields.io/pypi/v/marthouse?style=flat-square&color=2ea44f&label=PyPI" alt="PyPI" /></a>
-      <a href="https://github.com/godalida/marthouse/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/godalida/marthouse/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
-      <img src="https://img.shields.io/badge/dbt%20Core-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt Core" />
-      <img src="https://img.shields.io/badge/dlt-59C1D5?style=flat-square" alt="dlt" />
-      <img src="https://img.shields.io/badge/License-Apache%202.0-5B5BD6?style=flat-square" alt="Apache 2.0" />
-      <br/><br/>
-      <code>uvx marthouse</code> &nbsp;or&nbsp; <code>pip install marthouse</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="./assets/logos/koala-flow.png" width="28" height="28" align="center" alt="" /> <a href="https://github.com/godalida/koala-flow">Koala Flow</a></h3>
-      <b>The Data-First ML Orchestration Framework.</b><br/>
-      A lightweight Python library for batch inference pipelines built on <code>dlt</code> and <code>Narwhals</code>.
-      <br/><br/>
-      <a href="https://pypi.org/project/koala-flow/"><img src="https://img.shields.io/pypi/v/koala-flow?style=flat-square&color=2ea44f&label=PyPI" alt="PyPI" /></a>
-      <a href="https://github.com/godalida/koala-flow/actions"><img src="https://img.shields.io/github/actions/workflow/status/godalida/koala-flow/publish.yml?branch=main&style=flat-square&label=build" alt="Build" /></a>
-      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-      <br/><br/>
-      <code>pip install koala-flow</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="./assets/logos/koala-diff.png" width="28" height="28" align="center" alt="" /> <a href="https://github.com/godalida/koala-diff">Koala Diff</a></h3>
-      <b>Blazingly Fast Data Comparison.</b><br/>
-      A Rust-powered engine that compares massive CSV / Parquet datasets instantly — without blowing up your RAM.
-      <br/><br/>
-      <a href="https://pypi.org/project/koala-diff/"><img src="https://img.shields.io/pypi/v/koala-diff?style=flat-square&color=2ea44f&label=PyPI" alt="PyPI" /></a>
-      <a href="https://github.com/godalida/koala-diff/actions"><img src="https://img.shields.io/github/actions/workflow/status/godalida/koala-diff/CI.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <br/><br/>
-      <code>pip install koala-diff</code>
-    </td>
-  </tr>
-</table>
+<br/>
+
+<p align="center">
+  <a href="https://github.com/godalida/koala-flow"><img src="./assets/products/koala-flow.webp" alt="Koala Flow: data-first ML orchestration. Batch inference built on dlt and Narwhals." width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/godalida/koala-flow"><img src="https://img.shields.io/github/stars/godalida/koala-flow?style=flat-square&logo=github&label=Star&color=2b8fa3" alt="GitHub stars" /></a>
+  <a href="https://pypi.org/project/koala-flow/"><img src="https://img.shields.io/pypi/v/koala-flow?style=flat-square&color=2b8fa3&label=PyPI" alt="PyPI" /></a>
+  <a href="https://github.com/godalida/koala-flow/actions"><img src="https://img.shields.io/github/actions/workflow/status/godalida/koala-flow/publish.yml?branch=main&style=flat-square&label=build" alt="Build" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/godalida/koala-diff"><img src="./assets/products/koala-diff.webp" alt="Koala Diff: git diff for your data lake. Rust-powered comparison of massive CSV, Parquet and JSON datasets." width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/godalida/koala-diff"><img src="https://img.shields.io/github/stars/godalida/koala-diff?style=flat-square&logo=github&label=Star&color=22c3bc" alt="GitHub stars" /></a>
+  <a href="https://pypi.org/project/koala-diff/"><img src="https://img.shields.io/pypi/v/koala-diff?style=flat-square&color=22c3bc&label=PyPI" alt="PyPI" /></a>
+  <a href="https://github.com/godalida/koala-diff/actions"><img src="https://img.shields.io/github/actions/workflow/status/godalida/koala-diff/CI.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+</p>
 
 ---
 
