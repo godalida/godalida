@@ -25,21 +25,13 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
   </tr>
 </table>
 
-```python
-class GlennDalida:
-    role      = "Data & AI Engineering Lead · Technical Lead @ IBM"
-    based_in  = "Metro Manila, Philippines 🇵🇭"
-    education = "BS Applied Mathematics (Actuarial), Polytechnic University of the Philippines"
-    languages = ["Python", "SQL", "Go", "TypeScript", "Rust", "Bash"]
-    focus     = [
-        "Production data & ML pipelines",
-        "LLM workflows with human-in-the-loop review",
-        "Internal tools that remove manual work",
-    ]
+**What I focus on**
 
-    def motto(self):
-        return "Make data fast, reliable, and boring to operate."
-```
+- 🏭 Production data &amp; ML pipelines
+- 🤝 LLM workflows with human-in-the-loop review
+- 🛠️ Internal tools that remove manual work
+
+🎓 **BS Applied Mathematics** (Actuarial Mathematics), Polytechnic University of the Philippines
 
 ### 🔁 How I build data platforms
 
