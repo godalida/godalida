@@ -74,47 +74,37 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
 
 ## 🧩 Products I've Built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="./assets/logos/stagepro.svg" width="28" height="28" align="center" alt="" /> <a href="https://getstagepro.com">StagePro</a></h3>
-      <b>Worship presentation &amp; streaming desktop app.</b><br/>
-      macOS + Windows app that runs lyrics, scripture, cameras and streaming in one window. Offline-first, with preview before anything goes live.
-      <br/><br/>
-      <sub>RTMP to YouTube / Facebook · NDI output · multi-screen layouts · Free, Plus &amp; Campus plans</sub>
-      <br/><br/>
-      <img src="./assets/logos/stagepro-connect.png" width="20" height="20" align="center" alt="" /> <b><a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629">StagePro Connect</a></b>, the iPhone &amp; iPad companion: turns every device in the room into a StagePro <b>remote</b>, <b>projector</b>, <b>stage confidence</b> or <b>musician</b> screen over local Wi-Fi.
-      <br/><br/>
-      <a href="https://getstagepro.com"><img src="https://img.shields.io/badge/Website-getstagepro.com-2c5364?style=flat-square&logo=googlechrome&logoColor=white" alt="getstagepro.com" /></a>
-      <a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629"><img src="https://img.shields.io/badge/App%20Store-StagePro%20Connect-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="StagePro Connect on the App Store" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="./assets/logos/spiritual-food.png" width="28" height="28" align="center" alt="" /> <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659">Spiritual Food: In Due Season</a></h3>
-      <b>King James Bible and the Message, side by side.</b><br/>
-      iPhone, iPad and Apple Watch app that links every verse to the sermons that use it. Fully offline, no account, no ads, no data collected.
-      <br/><br/>
-      <sub>1,191 sermons · Strong's numbers · on-device "Ask" with Apple Intelligence · reading plans · 3D charts · iCloud sync</sub>
-      <br/><br/>
-      <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659"><img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Memucan</h3>
-      <b>AI video localization with human-in-the-loop.</b><br/>
-      Transcribe → translate → dub → remix pipeline where each LLM stage runs only after a person approves the previous one.
-      <br/><br/>
-      <sub>Low-confidence flags · glossary enforcement · role-based access · audit trail · encrypted BYO API keys</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="./assets/logos/bbcf.png" width="28" height="28" align="center" alt="" /> <a href="https://bbcfph.com">BBCF Web App</a></h3>
-      <b>Church video archive &amp; admin platform.</b><br/>
-      React/TypeScript PWA on Firebase with Firestore, Auth, Cloud Storage and Cloud Functions (Express) REST API.
-      <br/><br/>
-      <sub>Server-side RBAC · admin tools · GitHub Actions deploys + per-PR preview channels</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://getstagepro.com"><img src="./assets/products/stagepro.webp" alt="StagePro: worship presentation software for macOS and Windows. Every word, right on cue. With StagePro Connect for iPhone and iPad." width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://getstagepro.com"><b>getstagepro.com</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629"><b>StagePro Connect on the App Store</b></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659"><img src="./assets/products/spiritual-food.webp" alt="Spiritual Food: In Due Season. A count beside every verse. The King James Bible with the Message beside it, for iPhone, iPad and Apple Watch." width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659"><b>Download on the App Store</b></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://bbcfph.com"><img src="./assets/products/bbcf.webp" alt="BBCF: church video archive and admin platform. Every sermon, one tap away." width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://bbcfph.com"><b>bbcfph.com</b></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/products/memucan.webp" alt="Memucan: AI video localization. AI does the work, people sign off. Transcribe, translate, dub and remix, each stage approved by a reviewer." width="100%" />
+</p>
 
 ---
 
