@@ -82,6 +82,11 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
       macOS + Windows app that runs lyrics, scripture, cameras and streaming in one window. Offline-first, with preview before anything goes live.
       <br/><br/>
       <sub>RTMP to YouTube / Facebook · NDI output · multi-screen layouts · Free, Plus &amp; Campus plans</sub>
+      <br/><br/>
+      📱 <b><a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629">StagePro Connect</a></b>, the iPhone &amp; iPad companion: turns every device in the room into a StagePro <b>remote</b>, <b>projector</b>, <b>stage confidence</b> or <b>musician</b> screen over local Wi-Fi.
+      <br/><br/>
+      <a href="https://getstagepro.com"><img src="https://img.shields.io/badge/Website-getstagepro.com-2c5364?style=flat-square&logo=googlechrome&logoColor=white" alt="getstagepro.com" /></a>
+      <a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629"><img src="https://img.shields.io/badge/App%20Store-StagePro%20Connect-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="StagePro Connect on the App Store" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>📖 <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659">Spiritual Food: In Due Season</a></h3>
