@@ -1,20 +1,12 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Glenn%20Dalida&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Data%20%26%20AI%20Engineering%20Lead%20%40%20IBM%20%E2%80%A2%20Founder%20%40%20Koala%20Data%20Lab&descAlignY=58&descSize=18&animation=fadeIn" alt="Glenn Dalida" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/godalida">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2C9FBF&center=true&vCenter=true&width=640&lines=Leading+the+IBM+Manila+data+engineering+team;55%2B+ML+models+shipped+to+production;LLM+workflows+with+human-in-the-loop+review;dlt+%E2%80%A2+dbt+%E2%80%A2+Snowflake+%E2%80%A2+Airflow" alt="Typing SVG" />
-  </a>
+  <img src="./assets/header.svg" alt="Glenn Dalida, Data & AI Engineering Lead @ IBM" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/glenn-o-dalida"><img src="https://img.shields.io/badge/LinkedIn-glenn--o--dalida-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dalidaglenno6452@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://koaladatalab.com/"><img src="https://img.shields.io/badge/Koala%20Data%20Lab-koaladatalab.com-2c5364?style=flat-square&logo=googlechrome&logoColor=white" alt="Koala Data Lab" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Metro%20Manila%2C%20PH-203a43?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=godalida&style=flat-square&color=203a43&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
@@ -36,7 +28,6 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
 ```python
 class GlennDalida:
     role      = "Data & AI Engineering Lead · Technical Lead @ IBM"
-    founder   = "Koala Data Lab 🐨"
     based_in  = "Metro Manila, Philippines 🇵🇭"
     education = "BS Applied Mathematics (Actuarial), Polytechnic University of the Philippines"
     languages = ["Python", "SQL", "Go", "TypeScript", "Rust", "Bash"]
@@ -86,38 +77,6 @@ class GlennDalida:
 | Network Planner / Designer | Sharesource Australia BPO | 2017 – 2018 | Cost-optimized fiber networks with Python and Gurobi |
 
 </details>
-
----
-
-## 🐨 Koala Data Lab
-
-> **Building the future of on-demand Data Science & Engineering.**
-> We help enterprises ship AI and data products *weeks faster* through elastic, high-velocity infrastructure.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 AI &amp; ML</h4>
-      Custom models, NLP, and agentic workflows.
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚙️ Data Engineering</h4>
-      High-performance pipelines and modern ELT systems.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📈 Advanced Analytics</h4>
-      Predictive insights and decision-support systems.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧭 Strategy</h4>
-      Architecture guidance and data-maturity roadmaps.
-    </td>
-  </tr>
-</table>
-
-<p align="right"><a href="https://koaladatalab.com/">Visit koaladatalab.com →</a></p>
 
 ---
 
@@ -186,13 +145,18 @@ High-performance tools for data engineers.
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,go,ts,rust,js,postgres,bash,react,nodejs,express,nextjs,vite,fastapi,firebase,docker,kubernetes,gcp,aws,azure,terraform,linux,git,gitlab,githubactions&perline=10" alt="Tech stack" />
-  </a>
-</p>
-
 <table align="center">
+  <tr>
+    <td align="right"><b>💻 Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+    </td>
+  </tr>
   <tr>
     <td align="right"><b>🗄️ Data Engineering</b></td>
     <td>
@@ -239,6 +203,8 @@ High-performance tools for data engineers.
       <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
       <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda" />
     </td>
   </tr>
@@ -269,16 +235,14 @@ High-performance tools for data engineers.
 ## 🤝 Let's Connect
 
 <p align="center">
-  Open to collaborations on <b>data platforms</b>, <b>open-source tooling</b>, and <b>production AI with humans in the loop</b>.<br/>
-  Need a data or AI team on demand? Reach out via <a href="https://koaladatalab.com/">Koala Data Lab</a>.
+  Open to collaborations on <b>data platforms</b>, <b>open-source tooling</b>, and <b>production AI with humans in the loop</b>.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/glenn-o-dalida"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dalidaglenno6452@gmail.com"><img src="https://img.shields.io/badge/Gmail-dalidaglenno6452%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://koaladatalab.com/"><img src="https://img.shields.io/badge/Website-koaladatalab.com-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2c5364,50:203a43,100:0f2027" alt="footer" width="100%" />
+  <img src="./assets/footer.svg" alt="footer" width="100%" />
 </p>
