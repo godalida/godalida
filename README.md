@@ -77,19 +77,19 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 <a href="https://getstagepro.com">StagePro</a></h3>
+      <h3><img src="./assets/logos/stagepro.svg" width="28" height="28" align="center" alt="" /> <a href="https://getstagepro.com">StagePro</a></h3>
       <b>Worship presentation &amp; streaming desktop app.</b><br/>
       macOS + Windows app that runs lyrics, scripture, cameras and streaming in one window. Offline-first, with preview before anything goes live.
       <br/><br/>
       <sub>RTMP to YouTube / Facebook · NDI output · multi-screen layouts · Free, Plus &amp; Campus plans</sub>
       <br/><br/>
-      📱 <b><a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629">StagePro Connect</a></b>, the iPhone &amp; iPad companion: turns every device in the room into a StagePro <b>remote</b>, <b>projector</b>, <b>stage confidence</b> or <b>musician</b> screen over local Wi-Fi.
+      <img src="./assets/logos/stagepro-connect.png" width="20" height="20" align="center" alt="" /> <b><a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629">StagePro Connect</a></b>, the iPhone &amp; iPad companion: turns every device in the room into a StagePro <b>remote</b>, <b>projector</b>, <b>stage confidence</b> or <b>musician</b> screen over local Wi-Fi.
       <br/><br/>
       <a href="https://getstagepro.com"><img src="https://img.shields.io/badge/Website-getstagepro.com-2c5364?style=flat-square&logo=googlechrome&logoColor=white" alt="getstagepro.com" /></a>
       <a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629"><img src="https://img.shields.io/badge/App%20Store-StagePro%20Connect-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="StagePro Connect on the App Store" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📖 <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659">Spiritual Food: In Due Season</a></h3>
+      <h3><img src="./assets/logos/spiritual-food.png" width="28" height="28" align="center" alt="" /> <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659">Spiritual Food: In Due Season</a></h3>
       <b>King James Bible and the Message, side by side.</b><br/>
       iPhone, iPad and Apple Watch app that links every verse to the sermons that use it. Fully offline, no account, no ads, no data collected.
       <br/><br/>
@@ -107,7 +107,7 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
       <sub>Low-confidence flags · glossary enforcement · role-based access · audit trail · encrypted BYO API keys</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>⛪ <a href="https://bbcfph.com">BBCF Web App</a></h3>
+      <h3><img src="./assets/logos/bbcf.png" width="28" height="28" align="center" alt="" /> <a href="https://bbcfph.com">BBCF Web App</a></h3>
       <b>Church video archive &amp; admin platform.</b><br/>
       React/TypeScript PWA on Firebase with Firestore, Auth, Cloud Storage and Cloud Functions (Express) REST API.
       <br/><br/>
@@ -125,7 +125,7 @@ Tools for data engineers, all published on PyPI.
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🏠 <a href="https://github.com/godalida/marthouse">Marthouse</a></h3>
+      <h3><img src="./assets/logos/marthouse.svg" width="28" height="28" align="center" alt="" /> <a href="https://github.com/godalida/marthouse">Marthouse</a></h3>
       <a href="https://github.com/godalida/marthouse"><img src="https://raw.githubusercontent.com/godalida/marthouse/main/docs/assets/banner.svg" alt="Marthouse: load, transform and explore your data in one app" width="100%" /></a>
       <br/>
       <b>The open-source app for dbt Core and dlt.</b><br/>
@@ -144,7 +144,7 @@ Tools for data engineers, all published on PyPI.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌊 <a href="https://github.com/godalida/koala-flow">Koala Flow</a></h3>
+      <h3><img src="./assets/logos/koala-flow.png" width="28" height="28" align="center" alt="" /> <a href="https://github.com/godalida/koala-flow">Koala Flow</a></h3>
       <b>The Data-First ML Orchestration Framework.</b><br/>
       A lightweight Python library for batch inference pipelines built on <code>dlt</code> and <code>Narwhals</code>.
       <br/><br/>
@@ -155,7 +155,7 @@ Tools for data engineers, all published on PyPI.
       <code>pip install koala-flow</code>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/godalida/koala-diff">Koala Diff</a></h3>
+      <h3><img src="./assets/logos/koala-diff.png" width="28" height="28" align="center" alt="" /> <a href="https://github.com/godalida/koala-diff">Koala Diff</a></h3>
       <b>Blazingly Fast Data Comparison.</b><br/>
       A Rust-powered engine that compares massive CSV / Parquet datasets instantly — without blowing up your RAM.
       <br/><br/>
