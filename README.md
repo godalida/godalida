@@ -76,21 +76,37 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🎬 <a href="https://getstagepro.com">StagePro</a></h3>
       <b>Worship presentation &amp; streaming desktop app.</b><br/>
       macOS + Windows app that runs lyrics, scripture, cameras and streaming in one window. Offline-first, with preview before anything goes live.
       <br/><br/>
       <sub>RTMP to YouTube / Facebook · NDI output · multi-screen layouts · Free, Plus &amp; Campus plans</sub>
+      <br/><br/>
+      📱 <b><a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629">StagePro Connect</a></b>, the iPhone &amp; iPad companion: turns every device in the room into a StagePro <b>remote</b>, <b>projector</b>, <b>stage confidence</b> or <b>musician</b> screen over local Wi-Fi.
+      <br/><br/>
+      <a href="https://getstagepro.com"><img src="https://img.shields.io/badge/Website-getstagepro.com-2c5364?style=flat-square&logo=googlechrome&logoColor=white" alt="getstagepro.com" /></a>
+      <a href="https://apps.apple.com/us/app/stagepro-connect/id6825467629"><img src="https://img.shields.io/badge/App%20Store-StagePro%20Connect-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="StagePro Connect on the App Store" /></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h3>📖 <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659">Spiritual Food: In Due Season</a></h3>
+      <b>King James Bible and the Message, side by side.</b><br/>
+      iPhone, iPad and Apple Watch app that links every verse to the sermons that use it. Fully offline, no account, no ads, no data collected.
+      <br/><br/>
+      <sub>1,191 sermons · Strong's numbers · on-device "Ask" with Apple Intelligence · reading plans · 3D charts · iCloud sync</sub>
+      <br/><br/>
+      <a href="https://apps.apple.com/us/app/spiritual-food-in-due-season/id6830923659"><img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🌐 Memucan</h3>
       <b>AI video localization with human-in-the-loop.</b><br/>
       Transcribe → translate → dub → remix pipeline where each LLM stage runs only after a person approves the previous one.
       <br/><br/>
       <sub>Low-confidence flags · glossary enforcement · role-based access · audit trail · encrypted BYO API keys</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>⛪ <a href="https://bbcfph.com">BBCF Web App</a></h3>
       <b>Church video archive &amp; admin platform.</b><br/>
       React/TypeScript PWA on Firebase with Firestore, Auth, Cloud Storage and Cloud Functions (Express) REST API.
