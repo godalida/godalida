@@ -21,7 +21,7 @@ At **IBM** I lead the Manila data engineering team. I build internal tools and d
     <td align="center" width="25%"><h2>9</h2><sub>years in data &amp; ML</sub></td>
     <td align="center" width="25%"><h2>55+</h2><sub>ML models in production</sub></td>
     <td align="center" width="25%"><h2>~$5K</h2><sub>licensing saved per user / year with ORBIT</sub></td>
-    <td align="center" width="25%"><h2>2</h2><sub>open-source libraries on PyPI</sub></td>
+    <td align="center" width="25%"><h2>3</h2><sub>open-source tools on PyPI</sub></td>
   </tr>
 </table>
 
@@ -112,9 +112,28 @@ class GlennDalida:
 
 ## 🚀 Open Source
 
-High-performance tools for data engineers.
+Tools for data engineers, all published on PyPI.
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🏠 <a href="https://github.com/godalida/marthouse">Marthouse</a></h3>
+      <a href="https://github.com/godalida/marthouse"><img src="https://raw.githubusercontent.com/godalida/marthouse/main/docs/assets/banner.svg" alt="Marthouse: load, transform and explore your data in one app" width="100%" /></a>
+      <br/>
+      <b>The open-source app for dbt Core and dlt.</b><br/>
+      Load data from APIs, databases and files, transform it with tested models, and explore the results, all in one app, without living in a terminal and without giving up the plain files your team reviews in Git.
+      <br/><br/>
+      <sub>Visual model builder · lineage &amp; impact analysis · dlt pipelines from forms · SQL scratchpad with <code>ref()</code> · self-hosted team mode · no lock-in</sub>
+      <br/><br/>
+      <a href="https://pypi.org/project/marthouse/"><img src="https://img.shields.io/pypi/v/marthouse?style=flat-square&color=2ea44f&label=PyPI" alt="PyPI" /></a>
+      <a href="https://github.com/godalida/marthouse/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/godalida/marthouse/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+      <img src="https://img.shields.io/badge/dbt%20Core-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt Core" />
+      <img src="https://img.shields.io/badge/dlt-59C1D5?style=flat-square" alt="dlt" />
+      <img src="https://img.shields.io/badge/License-Apache%202.0-5B5BD6?style=flat-square" alt="Apache 2.0" />
+      <br/><br/>
+      <code>uvx marthouse</code> &nbsp;or&nbsp; <code>pip install marthouse</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🌊 <a href="https://github.com/godalida/koala-flow">Koala Flow</a></h3>
